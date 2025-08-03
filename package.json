@@ -1,0 +1,28 @@
+{
+  "name": "crud-auth",
+  "type": "module",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node --env-file=.env.production src/index.js",
+    "dev": "node --watch --env-file=.env.local src/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SantiagoDevX/crud-auth.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/SantiagoDevX/crud-auth/issues"
+  },
+  "homepage": "https://github.com/SantiagoDevX/crud-auth#readme",
+  "description": "",
+  "dependencies": {
+    "bcrypt": "6.0.0",
+    "express": "5.1.0",
+    "jsonwebtoken": "9.0.2",
+    "sequelize": "6.37.7"
+  }
+}
